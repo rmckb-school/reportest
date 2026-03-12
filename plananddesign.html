@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Plan & Design </title>
+	<link rel="stylesheet" href="CSS/plananddesign.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="icon" type="image/x-icon" href="Media/favicon.ico">
+	<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<h1><u>Plan and design (600 words max)</u></h1>
+<br></br?>
+
+<h2>Different project options and justification of design choices</h2>
+<p>My original idea was to use 2 Micro:Bits, a reciever & a sender, to feedback dangers
+of deforestation in a given area. On top of this, I planned to have the Python Programme
+take the current donations incoming from TeamTrees, a well known reforestation initiative,
+to try and make a net positive/negative forestation result. This had a few issues and
+got a bit too complicated, so here's what I ended up going with;</p>
+
+<p>The Micro:Bit Sender will send data it gets from the environment. An example of
+this would be if the motion sensor was activated (Which in this scenario is the tree
+being cut down), it sends a signal back to the Micro:Bit Reciever.</p>
+
+<p>The Micro:Bit Reciever will take any information from the Micro:Bit Sender, and
+send it through USB Serial to the Python Programme. The Python Programme will
+then output these results and put them into an excel sheet. All this information
+will lead to a final verdict of deforestation probability, using every possible
+sensor to try and detect if deforestation is occuring.</p>
+
+<h2>Stakeholders and end user need</h2>
+<p>This project focuses on the overall health of wildlife across Ireland, and as such it would
+positively affect the health of people in Ireland. Because of this, groups like the HSE, NPWS,
+and even organisations like the Irish Government would be stakeholders.</p>
+
+<h2>The technologies that will be used</h2>
+<p>2 Micro:Bit V2's, with a SR501 PIR Motion Detector, an Octopus Analog Noise
+Sound Detector (ELECFREAKS), a Motor:Bit Breakout Board (ELECFREAKS), and an 
+Analog Soil Moisture Sensor.
+<br>A PC Capable of running a Python script
+<br>A USB Cable to connect the Reciever to the PC.</p>
+
+<h2>System architecture</h2>
+<p></p>
+<br></br>
+<div class='click-zoom'> 
+  <label>
+      <input type='checkbox' />
+          <img src='Media/flow1.png' width="500">
+  </label>
+</div>
+
+<br></br>
+
+<div class='click-zoom'> 
+  <label>
+      <input type='checkbox' />
+          <img src='Media/flow2.png' width="500">
+  </label>
+</div> 
+
+<br><br>
+<p><a style="color: inherit;" target="_blank" href="index.html">Back to overview</a></p>
+<br></br>
+<br></br>
+<br></br>
+<br></br>
+<br></br>
+<br></br>
+<br></br>
+
+</body>
+</html>

@@ -1,0 +1,15 @@
+body {
+	font-family: "Manrope", sans-serif;
+	text-align: center;
+}
+
+.manrope-<uniquifier> {
+  font-family: "Manrope", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+h2 {
+	text-color: black;
+}

@@ -1,0 +1,45 @@
+body {
+	font-family: "Manrope", sans-serif;
+	text-align: center;
+	padding-left: 30%;
+	padding-right: 30%;
+}
+
+.manrope-<uniquifier> {
+  font-family: "Manrope", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+h2 {
+	text-color: black;
+	font-size: 25px;
+}
+
+video {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* below is taken from https://stackoverflow.com/a/56401601/765271*/
+
+.click-zoom input[type=checkbox] {
+  display: none
+}
+
+.click-zoom img {  
+  transition: transform 0.25s ease;
+  cursor: zoom-in
+}
+
+.click-zoom input[type=checkbox]:checked~img {
+  transform:  scale(2);
+  cursor: zoom-out
+}
+
+img {
+	border-radius: 25px;
+  background-color: #000000;
+  padding: 5px;
+}
